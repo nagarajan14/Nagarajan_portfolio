@@ -114,8 +114,8 @@ const Projects = () => {
             title: "Personal Portfolio Website",
             description: "Responsive ultra-premium portfolio built with Cursor AI, interactive UI, complex Framer Motion animations, and hosted online.",
             tech: ["Cursor AI", "React", "Tailwind CSS", "Framer Motion"],
-            liveUrl: "#",
-            githubUrl: "#"
+            liveUrl: "https://nagarajan-portfolio-six.vercel.app",
+            githubUrl: "https://github.com/nagarajan14/Nagarajan_portfolio"
         },
         {
             title: "Shackles: Mechanical Inter Symposium Website",
