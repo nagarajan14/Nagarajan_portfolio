@@ -93,10 +93,10 @@ const ProjectCard = ({ project, index }) => {
 
                         {/* Links */}
                         <div className="flex gap-4">
-                            <a href={project.liveUrl} className="flex items-center gap-1 sm:gap-2 text-white hover:text-gold transition-colors text-xs sm:text-sm font-orbitron tracking-wider">
+                            <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 sm:gap-2 text-white hover:text-gold transition-colors text-xs sm:text-sm font-orbitron tracking-wider">
                                 <ExternalLink size={16} /> LIVE DEMO
                             </a>
-                            <a href={project.githubUrl} className="flex items-center gap-1 sm:gap-2 text-white hover:text-gold transition-colors text-xs sm:text-sm font-orbitron tracking-wider">
+                            <a href={project.githubUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 sm:gap-2 text-white hover:text-gold transition-colors text-xs sm:text-sm font-orbitron tracking-wider">
                                 <Github size={16} /> SOURCE
                             </a>
                         </div>
@@ -129,6 +129,13 @@ const Projects = () => {
             description: "Ongoing IoT-integrated solution using real-time sensor data, vehicle speed, and historical metrics to accurately predict distance and optimize fuel consumption.",
             tech: ["IoT Sensors", "Machine Learning", "Python", "Data Analytics"],
             liveUrl: "#",
+            githubUrl: "#"
+        },
+        {
+            title: "AI Chatbot",
+            description: "An advanced conversational AI chatbot powered by Antigravity and Cloud technologies.",
+            tech: ["AI", "Antigravity", "Cloud", "React"],
+            liveUrl: "https://aichatbot-smoky-mu.vercel.app",
             githubUrl: "#"
         }
     ];
